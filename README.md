@@ -5,6 +5,6 @@ MY BODY IS A MACHINE THAT TURNS<br>
 <img src="C++.png" width="80" alt="C++"><br>
 INTO<br>
 <img src="garbage-can.png" width="80" alt="Garbage can">
-<img src="garbage.png" width="80" alt="Garbage">
 <img src="trash-overflow.png" width="80" alt="Overflowing trash">
+<img src="garbage.png" width="80" alt="Garbage">
 <img src="overflowing-trash-can.png" width="80" alt="overflowing trash  can">
